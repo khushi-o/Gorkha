@@ -1,0 +1,29 @@
+{
+  "brandName": "GORKHA'S FOOD",
+  "productName": "Organic Moringa Powder by Gorkha",
+  "tagline": "Pure. Simple. From Nature.",
+  "email": "foodgorkha@gmail.com",
+  "whatsappNumber": "",
+  "phone": "",
+  "address": "",
+  "hours": "",
+  "instagramUrl": "https://www.instagram.com/organicmoringapowderbygorkha/",
+  "siteUrl": "",
+  "packSizes": ["100 g", "200 g"],
+  "formEndpoint": "https://formsubmit.co/ajax/foodgorkha@gmail.com",
+  "certification": {
+    "statement": "",
+    "body": "",
+    "scheme": "",
+    "number": "",
+    "validity": "",
+    "scope": "",
+    "verifyUrl": ""
+  },
+  "productInfo": {
+    "ingredients": "",
+    "countryOfOrigin": "",
+    "marketer": "",
+    "fssai": ""
+  }
+}
